@@ -1,2 +1,4 @@
 # SPE01
-SO
+
+##EJERCICIO 1
+Primer Comit
